@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T15:29:27.127Z",
+  "timestamp": "2026-12-25T15:31:01.171Z",
   "results": [
     {
       "name": "Site loads",
@@ -19,13 +19,14 @@
     },
     {
       "name": "Railway backend responds",
-      "status": "PASS"
+      "status": "FAIL",
+      "error": "Backend unreachable"
     },
     {
       "name": "Mobile viewport ok",
       "status": "PASS"
     }
   ],
-  "passed": 6,
-  "failed": 0
+  "passed": 5,
+  "failed": 1
 }
